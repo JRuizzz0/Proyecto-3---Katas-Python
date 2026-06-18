@@ -543,7 +543,7 @@ if __name__ == "__main__":
 
     print("Esto eran pruebas automaticas, para continuar con las q se debe interactuar descoemnte el codigo de abajo del archivo uno a uno")
 
-   #Katas interactivas(no descomentar)
+   #Katas interactivas(no descomentar esta linea)
     # print("\n--- Probando Kata 8 (División Segura) ---")
     # division_segura()
     
